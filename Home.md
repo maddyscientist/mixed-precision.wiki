@@ -26,6 +26,8 @@ Not much to report here for now.  Just a collection of references and papers abo
 
 [Lattice QCD with Tensor cores](https://developer.nvidia.com/gtc/2019/video/S9330): work done by Jiqun Tu to accelerate the CG solver with a block preconditioner using tensor cores.  Example of shifting balance between communication and computation.
 
+[A fast scalable implicit solver for nonlinear time-evolution earthquake city problem on low-ordered unstructured finite elements with artificial intelligence and transprecision computing](https://dl.acm.org/citation.cfm?id=3291722): a mixed-precision solver using FP16-FP21-FP32-FP64 computing resulting in a large speedup on Summit.
+
 ## Non-solver Algorithms with Tensor cores ##
 
 [Accelerating 2D FFT: Exploit GPU Tensor Cores through Mixed-Precision](https://sc18.supercomputing.org/proceedings/src_poster/poster_files/spost111s2-file2.pdf): SC18 poster describing using tensor cores to accelerate the 2-d FFT.
@@ -49,3 +51,11 @@ Not much to report here for now.  Just a collection of references and papers abo
 [NVIDIA blog post about Volta architecture](https://devblogs.nvidia.com/inside-volta)
 
 [NVIDIA white paper about Turing](https://www.nvidia.com/content/dam/en-zz/Solutions/design-visualization/technologies/turing-architecture/NVIDIA-Turing-Architecture-Whitepaper.pdf)
+
+## Precision Studies ##
+
+[ADAPT: algorithmic differentiation applied to floating-point precision tuning](https://dl.acm.org/citation.cfm?id=3291720)
+
+## Floating Point and Real Number Representation ## 
+
+[Leveraging the bfloat16 Artificial Intelligence Datatype For Higher-Precision Computations](https://arxiv.org/pdf/1904.06376.pdf)
