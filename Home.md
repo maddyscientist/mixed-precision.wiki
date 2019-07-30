@@ -34,6 +34,8 @@ Not much to report here for now.  Just a collection of references and papers abo
 
 [Accelerating Reduction and Scan Using Tensor Core Units](https://arxiv.org/abs/1811.09736): paper utilizing the tensor core unit to accelerate reduction and scan operations.
 
+[Accelerating High-Resolution Weather Models with Deep-Learning Hardware](https://dl.acm.org/citation.cfm?doid=3324989.3325711): paper presented at PASC 2019 on whether low-precision tensor cores can be used for accelerating Legendre transforms in weather models.
+
 ## Implementing Mixed-Precision Algorithms in CUDA ##
 
 [Volta & Turing: Architecture and Performance optimization](https://developer.nvidia.com/gtc/2019/video/S9234): presentation by Guillaume Guillaume Thomas-Collignon on Volta and Turing optimization.  Includes examples of where and how to use half precision can benefit (from a roofline perspective).
